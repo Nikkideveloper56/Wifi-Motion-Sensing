@@ -22,7 +22,7 @@ scrolling spectral waveform — no special hardware, no monitor mode.
 
 ```bash
 cd project
-pip install -r requirements.txt --break-system-packages   # or use a venv
+pip install -r requirements.txt --break-system-packages  
 python backend.py
 ```
 
